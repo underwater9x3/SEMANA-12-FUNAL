@@ -1,0 +1,7 @@
+C:\Users\ramos\OneDrive\Escritorio\SEMANA 12_FUNAL\SEMANA 12 MAIN\bin\Debug\SEMANA 12 MAIN.exe.config
+C:\Users\ramos\OneDrive\Escritorio\SEMANA 12_FUNAL\SEMANA 12 MAIN\bin\Debug\SEMANA 12 MAIN.exe
+C:\Users\ramos\OneDrive\Escritorio\SEMANA 12_FUNAL\SEMANA 12 MAIN\bin\Debug\SEMANA 12 MAIN.pdb
+C:\Users\ramos\OneDrive\Escritorio\SEMANA 12_FUNAL\SEMANA 12 MAIN\obj\Debug\SEMANA 12 MAIN.csproj.AssemblyReference.cache
+C:\Users\ramos\OneDrive\Escritorio\SEMANA 12_FUNAL\SEMANA 12 MAIN\obj\Debug\SEMANA 12 MAIN.csproj.CoreCompileInputs.cache
+C:\Users\ramos\OneDrive\Escritorio\SEMANA 12_FUNAL\SEMANA 12 MAIN\obj\Debug\SEMANA 12 MAIN.exe
+C:\Users\ramos\OneDrive\Escritorio\SEMANA 12_FUNAL\SEMANA 12 MAIN\obj\Debug\SEMANA 12 MAIN.pdb
